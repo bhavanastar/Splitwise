@@ -24,7 +24,7 @@ public class SettleUpService {
     private UserRepository userRepository;
     private ExpenseUserRepository expenseUserRepository;
 
-    public GroupRepository GroupRepository(GroupRepository groupRepository,
+    public SettleUpService(GroupRepository groupRepository,
                                               ExpenseRepository expenseRepository,
                                               SettleUpStrategy settleUpStrategy,
                                            UserRepository userRepository,
@@ -43,7 +43,7 @@ public class SettleUpService {
         }
         User user = optionalUser.get();
         List<ExpenseUser> expenseUsers = expenseUserRepository.findAllByUser(user);
-
+        return null;
     }
 
     public List<Transaction> settleUpGroup(Long groupId) {

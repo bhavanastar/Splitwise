@@ -11,5 +11,11 @@ import lombok.Setter;
 public class Transaction {
     private User from;
     private User to;
-    private Double amount;
+    private Long amount;
+
+    public Transaction(User from, User to, Long amount) {
+        this.from = from;
+        this.to = to;
+        this.amount = amount;
+    }
 }
